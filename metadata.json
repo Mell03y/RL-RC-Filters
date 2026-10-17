@@ -1,0 +1,6 @@
+{
+  "name": "CIRCUIT LAB — RL ve RC Süzgeçleri 2D Elektronik Laboratuvarı",
+  "description": "Üniversite seviyesinde etkileşimli 2D elektronik laboratuvarı, breadboard devresi simülasyonu, osiloskop, frekans taraması, Bode eğrileri, deney raporu ve sınav modu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
